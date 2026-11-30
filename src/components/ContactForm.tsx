@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type ChangeEvent, type FormEvent } from "react";
+import { useState, type ChangeEvent, type SubmitEvent } from "react";
 
 const emptyForm = { name: "", email: "", message: "" };
 
@@ -18,7 +18,7 @@ export default function ContactForm() {
     setSent(false);
   };
 
-  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = (e: SubmitEvent<HTMLFormElement>) => {
     e.preventDefault();
 
     // There is no backend yet, so the message is not sent anywhere.
